@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Responsive Website</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <nav class="navbar">
+      <div class="logo">MySite</div>
+      <ul class="nav-links">
+        <li><a href="#">Home</a></li>
+        <li><a href="#">About</a></li>
+        <li><a href="#">Services</a></li>
+        <li><a href="#">Contact</a></li>
+      </ul>
+      <div class="menu-toggle">☰</div>
+    </nav>
+  </header>
+
+  <section class="hero">
+    <h1>Welcome to My Website</h1>
+    <p>This website is fully responsive using CSS Media Queries.</p>
+  </section>
+
+  <section class="content">
+    <div class="card">
+      <img src="https://picsum.photos/400/250?random=1" alt="Image 1">
+      <h2>Column 1</h2>
+      <p>Random Image 1</p>
+    </div>
+    <div class="card">
+      <img src="https://picsum.photos/400/250?random=2" alt="Image 2">
+      <h2>Column 2</h2>
+      <p>Random Image 2</p>
+    </div>
+    <div class="card">
+      <img src="https://picsum.photos/400/250?random=3" alt="Image 3">
+      <h2>Column 3</h2>
+      <p>Random Image 3</p>
+    </div>
+  </section>
+
+  <footer>
+    <p>© 2025 MySite. All rights reserved.</p>
+  </footer>
+
+  <script>
+    const toggle = document.querySelector(".menu-toggle");
+    const navLinks = document.querySelector(".nav-links");
+    toggle.addEventListener("click", () => {
+      navLinks.classList.toggle("active");
+    });
+  </script>
+</body>
+</html>
